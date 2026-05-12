@@ -52,8 +52,8 @@ It categorizes emails, extracts tasks, summarizes content, drafts professional r
 ### **1️⃣ Clone the Repository**
 
 ```bash
-git clone https://github.com/mondal-paushali03/inboxpert.git
-cd inboxpert
+git clone https://github.com/Mridul180304/inboXpert.git
+cd inboXpert
 ```
 
 ---
